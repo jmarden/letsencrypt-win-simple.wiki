@@ -1,5 +1,3 @@
-#How to Compile From Source Code
-
 Sometimes you want to use the latest version of the code before it has been released, or maybe you want to make some changes to the application and contribute them back to the community. Here are some simple steps to compile the application.
 
 1 Download the code.
