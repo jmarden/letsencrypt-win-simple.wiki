@@ -116,6 +116,8 @@ There's no support for AWS or Azure sites yet. Pull requests for them are welcom
 
 To get the project to build correctly you may need to copy the nuget "packages" folder that nuget creates into the letsencrypt-win/letsencrypt-win/ folder.
 
+You can see a full walk-through of building the app at https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Compile-From-Source-Code
+
 # Server Plugin System
 
 Adding a new server type can be as easy as adding a subclass of [this class](https://github.com/Lone-Coder/letsencrypt-win-simple/blob/master/letsencrypt-win-simple/Plugin/Plugin.cs) to the project and implementing just two methods.
