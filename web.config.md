@@ -2,6 +2,10 @@
 
 The web.config file for this app is used only to serve up the acme challenge file. Since the file doesn't have an extension, IIS won't serve it up by default. There are many different ways to code your web.config file so that it works with your site.
 
+###Notes:
+
+This is not in a released version of the code. If you want to take advantage of it, you will need to compile the code from source.
+
 ###Included File
 
 The file included with the application, in the application root is the web_config.xml. That file has been tested with stock IIS on Server 2012, Server 2012 R2, Server 2016, Win 7, and Win 8.1. It will not work with MVC sites out of the box. Supporting MVC sites then means that it won't work with some other sites. Since there may have to be varying ways to have the file setup so it works with everything, the application simply copies the web_config.xml file to be the web.config file when the certificate is being requested.
