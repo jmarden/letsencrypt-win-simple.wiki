@@ -9,3 +9,15 @@ The FileDateFormat is a string that is used to format the date of the pfx file's
 Default: ```yyyy/M/d/ h:m:s tt``` ex. 2016/1/21 2:58:12 PM
 
 See https://msdn.microsoft.com/en-us/library/8kb3ddd4(v=vs.110).aspx to create your own custom date format.
+
+###PFXPassword
+
+The password to sign all PFX files with. Default is empty.
+
+###RSAKeyBits
+
+The key size to sign the certificate with. Default is 2048, Minimum is 1024. This will not actually work until it is supported in ACMESharp.
+
+###HostsPerPage
+
+The number of hosts to display per page. Default is 50.
