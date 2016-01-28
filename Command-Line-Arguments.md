@@ -1,0 +1,22 @@
+# Command Line Arguments
+
+	LetsEncrypt.ACME 1.0.5795.26498
+	 Let's Encrypt
+
+	  --baseuri      	(Default: https://acme-v01.api.letsencrypt.org/) The address
+			 	of the ACME server to use.
+
+	  --accepttos    	Accept the terms of service.
+
+	  --renew        	Check for renewals.
+
+	  --test         	Overrides BaseURI setting to
+			 	https://acme-staging.api.letsencrypt.org/
+
+	  --help         	Display this help screen.
+
+	  --version      	Display version information.
+	  
+	  --centralsslstore	The path to the central ssl store to use (not in yet in a released version)
+
+          --hidehttps           Hides HTTP bindings that already have HTTP bindings
