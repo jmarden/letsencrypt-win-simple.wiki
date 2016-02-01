@@ -19,4 +19,4 @@
 	  
 	  --centralsslstore	The path to the central ssl store to use (not in yet in a released version)
 
-          --hidehttps           Hides HTTP bindings that already have HTTP bindings
+	  --hidehttps           Hides HTTP bindings that already have HTTP bindings
