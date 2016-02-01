@@ -4,7 +4,7 @@ The web.config file for this app is used only to serve up the acme challenge fil
 
 ###Notes:
 
-This is not in a released version of the code. If you want to take advantage of it, you will need to compile the code from source.
+This was released in version 1.8
 
 ###Included File
 
