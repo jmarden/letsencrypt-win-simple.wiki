@@ -17,6 +17,8 @@
 
 	  --version      	Display version information.
 	  
-	  --centralsslstore	The path to the central ssl store to use (not in yet in a released version)
+	  --centralsslstore	The path to the central ssl store to use
 
 	  --hidehttps           Hides HTTP bindings that already have HTTP bindings
+
+	  --san                 Runs per site not per host, supports SAN certificates (not in yet in a released version)
