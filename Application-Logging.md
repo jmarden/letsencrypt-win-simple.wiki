@@ -8,6 +8,10 @@ The application is setup using [serilog](http://serilog.net/) for logging. By de
 
 Logs any errors thrown or encountered.
 
+####Warning
+
+Logs any errors that don't cause fatal errors. Ex. an override parameter isn't set so it uses the default.
+
 ####Information
 
 Anywhere the application prints to the console (besides asking for input)
