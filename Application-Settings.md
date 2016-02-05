@@ -21,3 +21,13 @@ The key size to sign the certificate with. Default is 2048, Minimum is 1024. Thi
 ###HostsPerPage
 
 The number of hosts to display per page. Default is 50.
+
+###CertificatePath
+
+The path where certificates and request files are stored. 
+
+Default is empty which resolves to `[Drive]:\Users\[User]\AppData\Roaming\letsencrypt-win-simple\httpsacme-v01.api.letsencrypt.org`. 
+
+All directories and subdirectories in the specified path are created unless they already exist.
+
+The default path is used when the specified path is invalid.
