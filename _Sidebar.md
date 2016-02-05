@@ -1,6 +1,6 @@
 [Wiki Home](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki)
 * [web.config](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/web.config)
-* [Appliction Settings](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Settings)
+* [Application Settings](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Settings)
 * [Application Logging](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Logging)
 * [Command Line Arguments](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Command-Line-Arguments)
 * [Task Scheduler Settings](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Windows-Task-Scheduler-Settings)
