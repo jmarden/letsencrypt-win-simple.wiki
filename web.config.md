@@ -33,3 +33,13 @@ The following should work for MVC sites.
 </configuration>
 ```
 Source: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/37
+
+###mod_rewrite Joomla Support
+Add the following rule into your web.config in the site root.
+```
+<rule name="LetsEncrypt Rule" stopProcessing="true">
+    <match url="^\.well-known.*$" />
+    <action type="None" />
+</rule>
+```
+Source: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/103
