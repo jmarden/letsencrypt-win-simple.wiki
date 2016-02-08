@@ -26,7 +26,7 @@ The number of hosts to display per page. Default is 50.
 
 The path where certificates and request files are stored. 
 
-Default is empty which resolves to `[Drive]:\Users\[User]\AppData\Roaming\letsencrypt-win-simple\httpsacme-v01.api.letsencrypt.org`. 
+Default is empty which resolves to `%appdata%\letsencrypt-win-simple\[BaseUri]`. 
 
 All directories and subdirectories in the specified path are created unless they already exist.
 
