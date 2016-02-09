@@ -21,4 +21,6 @@
 
 	  --hidehttps           Hides HTTP bindings that already have HTTP bindings
 
-	  --san                 Runs per site not per host, supports SAN certificates (not in yet in a released version)
+	  --san                 Runs per site not per host, supports SAN certificates (Pre-Release)
+
+	  --replaceexisting    Replaces existing HTTPS bindings, (Not yet released) [#94](https://github.com/Lone-Coder/letsencrypt-win-simple/issues/94)
