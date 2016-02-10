@@ -16,7 +16,7 @@ The password to sign all PFX files with. Default is empty.
 
 ###RSAKeyBits
 
-The key size to sign the certificate with. Default is 2048, Minimum is 1024. This will not actually work until it is supported in ACMESharp.
+The key size to sign the certificate with. Default is 2048, Minimum is 1024.
 
 ###HostsPerPage
 
