@@ -16,7 +16,7 @@ To make a change to the web.config file, simply open the web_config.xml file in 
 
 ###MVC Changes
 
-The following should work for MVC sites.
+The following should work for MVC sites and ASP.NET Core 1.0 sites.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
@@ -32,7 +32,7 @@ The following should work for MVC sites.
     </system.webServer>
 </configuration>
 ```
-Source: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/37
+Sources: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/37, https://github.com/Lone-Coder/letsencrypt-win-simple/issues/114
 
 ###mod_rewrite Joomla Support
 Add the following rule into your web.config in the site root.
