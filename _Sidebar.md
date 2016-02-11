@@ -1,4 +1,5 @@
 [Wiki Home](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki)
+* [How to Run](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to_Run)
 * [web.config](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/web.config)
 * [Application Settings](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Settings)
 * [Application Logging](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Logging)
