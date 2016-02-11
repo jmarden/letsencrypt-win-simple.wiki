@@ -1,4 +1,10 @@
-# Command Line Arguments
+##Overview
+Here are all of the command line arguments the program accepts.
+
+To see some use cases, head to [How to Run](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Run)
+
+##Arguments
+
 
 	  --baseuri      	    (Default: https://acme-v01.api.letsencrypt.org/) The address
                             of the ACME server to use.
