@@ -20,5 +20,5 @@
 
 	  --san                 Runs per site not per host, supports SAN certificates (Pre-Release)
 
-	  --replaceexisting     Replaces existing HTTPS bindings, (Not yet released)
+	  --keepexisting        Keeps existing HTTPS bindings, (Not yet released)
                             (https://github.com/Lone-Coder/letsencrypt-win-simple/issues/94)
