@@ -32,7 +32,7 @@ By default, this directory won’t be visible to the outside world. You need to 
 5. Verify that the Authentication settings allow Anonymous Authentication.
 6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and replace the web.config file with the Web_Config.xml file in the client's root folder (c:\letsencrypt) in the example below.
 
-''''
+````
 <?xml version="1.0" encoding="UTF-8"?>
 <configuration>
     <system.webServer>
@@ -41,9 +41,9 @@ By default, this directory won’t be visible to the outside world. You need to 
         </staticContent>
     </system.webServer>
 </configuration>
-''''
+````
 
-If it doesn’t, make the adjustment so the fileExtension=”.”. If it’s “.*” this won’t work properly.
+If it doesn’t, make the adjustment so the fileExtension=".". If it’s ".*" this won’t work properly.
 
 ##Running the Client
 Assuming you’ve installed the client on one of your Exchange 2016 servers, now you’ll need to run it. I ran it in PowerShell. Run PowerShell with administrative privileges. Then change your directory to be wherever you’ve installed the letsencrypt.exe client. Mine was in c:\letsencrypt
