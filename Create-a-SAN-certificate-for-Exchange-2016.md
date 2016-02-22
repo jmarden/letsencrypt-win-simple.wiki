@@ -21,7 +21,7 @@ For a more detailed tutorial on this, Gareth does a great job with this [article
 Anyway, if you’ve followed my advice, you only need a certificate for mail.domain.com and autodiscover.domain.com. If you’re planning something else, please use the above to make sure those other domains are added as SANs when you create your certificate request. Especially if you’re planning to have regional URLs in the bound model described by Ross Smith IV.
 
 ##IIS Settings Changes (Manual Install)
-Before you can do anything else, we need to make sure that IIS will respond with the appropriate authorization responses externally. The ACME servers will try to verify that you’re running the client on the server that you’re trying to get a certificate for. So the client software will create files in %SystemDrive%\inetpub\wwwroot in a folder called “.well-known/acme-challenge”.
+Before you can do anything else, we need to make sure that IIS will respond with the appropriate authorization responses externally. The ACME servers will try to verify that you’re running the client on the server that you’re trying to get a certificate for. So the client software will create files in %SystemDrive%\inetpub\wwwroot in a folder called ".well-known/acme-challenge".
 
 By default, this directory won’t be visible to the outside world. You need to adjust IIS settings for this directory to allow access.
 
@@ -30,7 +30,7 @@ By default, this directory won’t be visible to the outside world. You need to 
 3. Open the SSL settings for that folder.
 4. Uncheck “Require SSL”. Click Apply on the right side.
 5. Verify that the Authentication settings allow Anonymous Authentication.
-6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and replace the web.config file with the Web_Config.xml file from in the client's root folder (c:\letsencrypt).
+6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and replace the web.config file with the Web_Config.xml file in the client's root folder (c:\letsencrypt).
 
 ##Running the Client
 Assuming you’ve installed the client on one of your Exchange 2016 servers, now you’ll need to run it. I ran it in PowerShell. Run PowerShell with administrative privileges. Then change your directory to be wherever you’ve installed the letsencrypt.exe client. Mine was in c:\letsencrypt
@@ -64,7 +64,7 @@ N
 If you select No above, the renewal will only run when you are logged on, if you want it to run when you are not logged on, select ```Y ``` and enter your credentials.
 
 Updating Website Bindings to Use the New Certificate
-At this point, the cert will be installed and registered in IIS, but the Default Web Site won’t switch to using it automatically. You’ll need to right-click “Default Web Site”. Choose “Edit Bindings…”. Click on https, port 43, *. Click “Edit…”. Change the SSL certificate to the one named “webmail.domain.com” which will be followed by the date you created the certificate using Let’s Encrypt. Click Ok. Try to access https://webmail.domain.com/owa to verify it works.
+At this point, the cert will be installed and registered in IIS, but the Default Web Site won’t switch to using it automatically. You’ll need to right-click "Default Web Site". Choose "Edit Bindings...". Click on https, port 43, *. Click "Edit...". Change the SSL certificate to the one named "webmail.domain.com" which will be followed by the date you created the certificate using Let’s Encrypt. Click Ok. Try to access https://webmail.domain.com/owa to verify it works.
 ##Final Steps
 Now that you’ve installed this cert on one of your Exchange servers, you’ll need to install this cert on the other servers in your lab.
 
