@@ -2,6 +2,7 @@
 Here are all of the command line arguments the program accepts.
 
 To see some use cases, head to [How to Run](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Run)
+
 To see how to use a custom install script with the Manual, FTP, or WebDav plugin see [here](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Install-Script).
 
 ##Arguments
