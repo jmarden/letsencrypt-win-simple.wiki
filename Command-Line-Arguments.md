@@ -23,7 +23,7 @@ To see some use cases, head to [How to Run](https://github.com/Lone-Coder/letsen
 
   --script              A script for installation of non IIS Plugin. (Not Yet Released)
 
-  --scriptparamaters    Paramaters for the script for installation of non IIS
+  --scriptparameters    Parameters for the script for installation of non IIS
                         Plugin. (Not Yet Released)
 
   --centralsslstore     Path for Centralized Certificate Store (This enables
