@@ -2,6 +2,8 @@
 
 Here are some ways to run the app. This page is currently a work in progress.
 
+To see how to use a custom install script with the Manual, FTP, or WebDav plugin see [here](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Install-Script).
+
 (I) Means it is interactive and requires info from the user
 
 (U) Means it is unattended and shouldn't require any further info from the user
