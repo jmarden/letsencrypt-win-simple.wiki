@@ -8,3 +8,4 @@
 * [IIS 7.5 and Lower](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/IIS-7.5-and-Lower)
 * [How To Compile](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Compile-From-Source-Code)
 * [How to Create a SAN Certificate for Exchange 2016](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Create-a-SAN-certificate-for-Exchange-2016)
+* [Install Script](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Install-Script)
