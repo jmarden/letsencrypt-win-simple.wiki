@@ -4,27 +4,38 @@ Here are all of the command line arguments the program accepts.
 To see some use cases, head to [How to Run](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Run)
 
 ##Arguments
+```
+  --baseuri             (Default: https://acme-v01.api.letsencrypt.org/) The
+                        address of the ACME server to use.
 
+  --accepttos           Accept the terms of service.
 
-	  --baseuri      	    (Default: https://acme-v01.api.letsencrypt.org/) The address
-                            of the ACME server to use.
+  --renew               Check for renewals.
 
-	  --accepttos    	    Accept the terms of service.
+  --test                Overrides BaseUri setting to
+                        https://acme-staging.api.letsencrypt.org/
 
-	  --renew        	    Check for renewals.
+  --manualhost          A host name to manually get a certificate for.
+                        --webroot must also be set.
 
-	  --test         	    Overrides BaseURI setting to
-			 	            https://acme-staging.api.letsencrypt.org/
+  --webroot             (Default: %SystemDrive%\inetpub\wwwroot) A web root for
+                        the manual host name for authentication.
 
-	  --help         	    Display this help screen.
+  --script              A script for installation of non IIS Plugin. (Not Yet Released)
 
-	  --version      	    Display version information.
-	  
-	  --centralsslstore	    The path to the central ssl store to use
+  --scriptparamaters    Paramaters for the script for installation of non IIS
+                        Plugin. (Not Yet Released)
 
-	  --hidehttps           Hides HTTP bindings that already have HTTP bindings
+  --centralsslstore     Path for Centralized Certificate Store (This enables
+                        Centralized SSL). Ex. \\storage\central_ssl\
 
-	  --san                 Runs per site not per host, supports SAN certificates (Pre-Release)
+  --hidehttps           Hide sites that have existing HTTPS bindings
 
-	  --keepexisting        Keeps existing HTTPS bindings, (Not yet released)
-                            (https://github.com/Lone-Coder/letsencrypt-win-simple/issues/94)
+  --san                 Certificates per site instead of per host
+
+  --keepexisting        Keep existing HTTPS bindings, and certificates
+
+  --help                Display this help screen.
+
+  --version             Display version information.
+```
