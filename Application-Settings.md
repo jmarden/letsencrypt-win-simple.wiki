@@ -31,3 +31,11 @@ Default is empty which resolves to `%appdata%\letsencrypt-win-simple\[BaseUri]`.
 All directories and subdirectories in the specified path are created unless they already exist.
 
 The default path is used when the specified path is invalid.
+
+###CertificateStore
+
+The certificate store to save the certificates in.
+
+###CleanupFolders
+
+If set to True, it will cleanup the folder structure and files it creates under the site for authorization.
