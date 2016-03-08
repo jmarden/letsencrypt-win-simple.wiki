@@ -39,6 +39,7 @@ Warning creating HTTPS Binding for {host}.
 The HTTP binding is IP specific; the app can create it. However, if you have other HTTPS sites they will all get an invalid certificate error until you manually edit one of their HTTPS bindings.
 You need to edit the binding, turn off SNI, click OK, edit it again, enable SNI and click OK. That should fix the error.
 Otherwise, manually create the HTTPS binding and rerun the application.
+You can see https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/HTTPS-Binding-With-Specific-IP for more information.
 Press Y to acknowledge this and continue. Press any other key to stop installing the certificate
 ```
 If you press ```Y ``` it will create the HTTPS binding for the same IP address the HTTP binding is using. You will then want to read through the Resolution steps to mitigate the issue.
