@@ -1,4 +1,5 @@
 [Wiki Home](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki)
+* [Enhancement Voting](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Enhancement-Voting)
 * [How to Run](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/How-to-Run)
 * [web.config](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/web.config)
 * [Application Settings](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Application-Settings)
