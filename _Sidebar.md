@@ -12,3 +12,4 @@
 * [Install Script](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Install-Script)
 * [HTTPS Binding With Specific IP](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/HTTPS-Binding-With-Specific-IP)
 * [A specified logon session does not exist](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/A-specified-logon-session-does-not-exist)
+* [Missing Certificate Chain](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Missing-Certificate-Chain)
