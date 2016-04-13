@@ -34,12 +34,15 @@ The following should work for MVC sites and ASP.NET Core 1.0 sites.
 ```
 Sources: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/37, https://github.com/Lone-Coder/letsencrypt-win-simple/issues/114
 
-###mod_rewrite Joomla Support
-Add the following rule into your web.config in the site root.
+###URL rewrite support
+
+To add support within sites that use URL Rewrite rules (for example Joomla or Wordpress), add the following rule into your web.config in the site root under `configuration\system.webServer\rewrite\rules`. This rule should be the first one right after the `<clear />` (if there is one).
+
 ```
 <rule name="LetsEncrypt Rule" stopProcessing="true">
     <match url="^\.well-known.*$" />
     <action type="None" />
 </rule>
 ```
+
 Source: https://github.com/Lone-Coder/letsencrypt-win-simple/issues/103
