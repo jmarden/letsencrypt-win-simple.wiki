@@ -21,11 +21,11 @@ For a more detailed tutorial on this, Gareth does a great job with this [article
 Anyway, if you’ve followed my advice, you only need a certificate for mail.domain.com and autodiscover.domain.com. If you’re planning something else, please use the above to make sure those other domains are added as SANs when you create your certificate request. Especially if you’re planning to have regional URLs in the bound model described by Ross Smith IV.
 
 ##IIS Settings Changes (Manual Install)
-Before you can do anything else, we need to make sure that IIS will respond with the appropriate authorization responses externally. The ACME servers will try to verify that you’re running the client on the server that you’re trying to get a certificate for. So the client software will create files in %SystemDrive%\inetpub\wwwroot in a folder called ".well-known/acme-challenge".
+Before you can do anything else, we need to make sure that IIS will respond with the appropriate authorization responses externally. The ACME servers will try to verify that you’re running the client on the server that you’re trying to get a certificate for. So the client software will create files in %SystemDrive%\inetpub\wwwroot in a folder called ".well-known\acme-challenge".
 
 By default, this directory won’t be visible to the outside world. You need to adjust IIS settings for this directory to allow access.
 
-1. Create the .well-known/acme-challenge folder in your wwwroot directory. By default, this path should be: C:\inetpub\wwwroot\.well-known\acme-challenge
+1. Create the .well-known\acme-challenge folder in your wwwroot directory. By default, this path should be: C:\inetpub\wwwroot\.well-known\acme-challenge
 2. In Internet Information Services (IIS) Manager, under Default Web Site, find the new acme-challenge folder you created.
 3. Open the SSL settings for that folder.
 4. Uncheck “Require SSL”. Click Apply on the right side.
@@ -33,7 +33,7 @@ By default, this directory won’t be visible to the outside world. You need to 
 6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and replace the web.config file with the Web_Config.xml file in the client's root folder (c:\letsencrypt in the example below).
 
 ##Running the Client
-Assuming you’ve installed the client on one of your Exchange 2016 servers, now you’ll need to run it. I ran it in PowerShell. Run PowerShell with administrative privileges. Then change your directory to be wherever you’ve installed the letsencrypt.exe client. Mine was in c:\letsencrypt
+Assuming you’ve installed the client on one of your Exchange 2016 servers, now you’ll need to run it. I ran it in PowerShell. Run PowerShell with administrative privileges. Then change your directory to be wherever you’ve installed the letsencrypt.exe client. Mine was installed in c:\letsencrypt
 ````
 letsencrypt.exe --san
 ````
