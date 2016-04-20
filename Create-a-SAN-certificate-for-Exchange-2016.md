@@ -9,7 +9,7 @@ mail.domain.com
 
 For my lab, I want to concentrate on a SAN cert that handles just those two names and nothing else. Let's Encrypt only allows up to 100 SANs on a certificate, so be aware of that limitation if you’re planning a very complicated Exchange deployment.
 
-Let's Encrypt also has some limits on certificates, you can only generate 5 certificates for a given domain per 7 days. A SAN certificate counts as 1 certificate even if you have 100 subdomains of domain.com on it. You may run into this limit if you have issues with generating and installing your certificate.
+Let's Encrypt also has some limits on certificates, you can only generate 20 certificates for a given domain per 7 days. A SAN certificate counts as 1 certificate even if you have 100 subdomains of domain.com on it. You may run into this limit if you have issues with generating and installing your certificate.
 
 If your exchange environment isn't live yet, or if you can take an outage, you should run the client with the ```--test ``` argument in addition to the others. That won't count against your limits, but it doesn't generate a trusted certificate. So you will get certificate warnings.
 
