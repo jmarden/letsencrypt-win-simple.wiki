@@ -20,11 +20,11 @@ You can see in the screenshot that "Let's Encrypt Authority X1" was present ther
 
 Again, **make sure you remove the X1 intermediate certificate from all certificate stores**: the Local Computer, any user that ran Let's Encrypt, and as the Local System.
 
-###Refresh the certificate chain in IIS
-After the intermediate certificates have been removed, right click the web site in IIS Manager and choose _Edit Bindings..._. Then, select the _https_ _Type_ that the certificate is currently assigned to and click the _Edit..._ button. Select some other _SSL Certificate_ then re-select the desired certificate and click _OK_.
-
 ###Run MMC as Local System
 You need to download [PsTools from SysInternals](https://technet.microsoft.com/en-us/sysinternals/psexec.aspx) and run psexec -i -s mmc.exe, go to File -> Add-Remove Snap-in, choose Certificates and My user account.
+
+###Refresh the certificate chain in IIS
+After the intermediate certificates have been removed, right click the web site in IIS Manager and choose _Edit Bindings..._. Then, select the _https_ _Type_ that the certificate is currently assigned to and click the _Edit..._ button. Select some other _SSL Certificate_ then re-select the desired certificate and click _OK_.
 
 ###NOTES
 * Since browsers may cache intermediates themselves, the most reliable test for the fix is an [openssl command](https://community.letsencrypt.org/t/iis-8-5-building-incorrect-chain-with-lets-encrypt-authority-x3/13320/76) or using [SSL Server Test](https://www.ssllabs.com/ssltest/analyze.html), which among other things will say "This server's certificate chain is incomplete. Grade capped to B." and "Extra download" as in this screenshot:
