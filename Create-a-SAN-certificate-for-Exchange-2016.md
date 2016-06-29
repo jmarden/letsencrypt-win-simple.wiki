@@ -25,12 +25,12 @@ Before you can do anything else, we need to make sure that IIS will respond with
 
 By default, this directory won’t be visible to the outside world. You need to adjust IIS settings for this directory to allow access.
 
-1. Create the .well-known\acme-challenge folder in your wwwroot directory. By default, this path should be: C:\inetpub\wwwroot\.well-known\acme-challenge
+1. Create the `.well-known\acme-challenge` folder in your wwwroot directory. By default, this path should be: `C:\inetpub\wwwroot\.well-known\acme-challenge`. You will probably need to do this from the command line.
 2. In Internet Information Services (IIS) Manager, under Default Web Site, find the new acme-challenge folder you created.
 3. Open the SSL settings for that folder.
 4. Uncheck “Require SSL”. Click Apply on the right side.
 5. Verify that the Authentication settings allow Anonymous Authentication.
-6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and replace the web.config file with the Web_Config.xml file in the client's root folder (c:\letsencrypt in the example below).
+6. IIS doesn’t allow files without an extension to be retrieved from a server by default. There isn’t a MIME type created for files without an extension, so IIS will refuse those requests with a 404 Not Found. Check the acme-challenge directory and create or replace the `web.config` file with the content of the `Web_Config.xml` file in the client's root folder (`c:\letsencrypt` in the example below).
 
 ##Running the Client
 Assuming you’ve installed the client on one of your Exchange 2016 servers, now you’ll need to run it. I ran it in PowerShell. Run PowerShell with administrative privileges. Then change your directory to be wherever you’ve installed the letsencrypt.exe client. Mine was installed in c:\letsencrypt
