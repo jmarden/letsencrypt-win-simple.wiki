@@ -5,6 +5,8 @@ To see some use cases, head to [How to Run](https://github.com/Lone-Coder/letsen
 
 To see how to use a custom install script with the Manual, FTP, or WebDav plugin see [here](https://github.com/Lone-Coder/letsencrypt-win-simple/wiki/Install-Script).
 
+NOTE: Arguments are saved for each site so the same arguments apply when renewed. If you don't want an argument to apply to multiple sites, then run the program multiple times.
+
 ##Arguments
 ```
   --baseuri             (Default: https://acme-v01.api.letsencrypt.org/) The
