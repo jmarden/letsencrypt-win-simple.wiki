@@ -52,10 +52,10 @@ To see how to use a custom install script with the Manual, FTP, or WebDav plugin
 
 ```letsencrypt.exe --baseuri https://acme-v01.api.letsencrypt.org/```
 
-###Warmup site URI before authorization (U)
+###Warmup site URI before authorization (I)
 
 ```letsencrypt.exe --warmup```
 
-###Certificate for Manual Site SAN, warming up all sites before authorization (I)
+###Certificate for Site SAN, warming up all sites before authorization (I)
 
 ```letsencrypt.exe --san --warmup```
