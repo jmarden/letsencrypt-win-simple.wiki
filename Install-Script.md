@@ -1,9 +1,6 @@
 ###Overview
 You can run an install script directly from the client after the certificate is generated via the Manual, FTP, or WebDav plugins.
 
-###Notes
-This is not currently in a released version
-
 ###How to Use
 You just need to append 1 or 2 arguments to the client when you run it.
 ```
