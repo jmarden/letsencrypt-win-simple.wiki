@@ -19,7 +19,7 @@ NOTE: Arguments are saved for each site so the same arguments apply when renewed
   --test                Overrides BaseUri setting to
                         https://acme-staging.api.letsencrypt.org/
 
-  --manualhost          A host name to manually get a certificate for.
+  --manualhost          A host name (or CSV list of host names in --san mode) to manually get a certificate for.
                         --webroot must also be set.
 
   --webroot             (Default: %SystemDrive%\inetpub\wwwroot) A web root for
@@ -36,6 +36,7 @@ NOTE: Arguments are saved for each site so the same arguments apply when renewed
   --hidehttps           Hide sites that have existing HTTPS bindings
 
   --san                 Certificates per site instead of per host
+                        --manualhost maybe used to pass a list of hosts, the first of which will be used as the primary CN.
 
   --keepexisting        Keep existing HTTPS bindings, and certificates
 
@@ -44,4 +45,10 @@ NOTE: Arguments are saved for each site so the same arguments apply when renewed
   --version             Display version information.
 
   --warmup              Load the site URI(s) before authorization
+
+  --forcerenewal        Causes the renewal logic to ignore the Date in the registry and renew the certificate.
+
+  --notaskscheduler     Skips the prompt and code for creating/updating the scheduled task.
+
+  --closeonfinish       Prevents the app from waiting for a key press at the end of execution.
 ```
